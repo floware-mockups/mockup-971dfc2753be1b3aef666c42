@@ -1,0 +1,315 @@
+{
+  "title": "Gestione manutenzione del verde pubblico",
+  "description": "Smistamento e monitoraggio delle richieste di manutenzione, con priorità, quartiere e stato degli interventi.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "richieste-verde",
+      "title": "Richieste di manutenzione",
+      "description": "Bacheca delle segnalazioni e degli interventi sul verde pubblico, organizzata per stato.",
+      "metrics": [
+        {
+          "label": "Richieste totali",
+          "value": "8"
+        },
+        {
+          "label": "Da assegnare",
+          "value": "2"
+        },
+        {
+          "label": "In lavorazione",
+          "value": "3"
+        },
+        {
+          "label": "Completate",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Codice richiesta",
+        "Quartiere",
+        "Area verde",
+        "Intervento richiesto",
+        "Priorità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "RV-0691",
+          "Lumo Alto",
+          "Giardino delle Nubi",
+          "Potatura alberi",
+          "Alta",
+          "Da assegnare"
+        ],
+        [
+          "RV-0692",
+          "Vela Nord",
+          "Parco delle Lanterne",
+          "Riparazione irrigazione",
+          "Media",
+          "In lavorazione"
+        ],
+        [
+          "RV-0693",
+          "Nubi Centro",
+          "Viale dei Salici",
+          "Rimozione ramo caduto",
+          "Urgente",
+          "In lavorazione"
+        ],
+        [
+          "RV-0694",
+          "Lumo Alto",
+          "Piazza delle Foglie",
+          "Sfalcio erba",
+          "Bassa",
+          "Completata"
+        ],
+        [
+          "RV-0695",
+          "Vela Nord",
+          "Giardino delle Nubi",
+          "Controllo giochi e siepi",
+          "Media",
+          "Da assegnare"
+        ],
+        [
+          "RV-0696",
+          "Nubi Centro",
+          "Boschetto delle Vele",
+          "Sostituzione panchina",
+          "Bassa",
+          "Completata"
+        ],
+        [
+          "RV-0697",
+          "Lumo Est",
+          "Parco delle Lanterne",
+          "Potatura siepi",
+          "Media",
+          "In lavorazione"
+        ],
+        [
+          "RV-0698",
+          "Vela Sud",
+          "Viale dei Salici",
+          "Ripristino aiuola",
+          "Alta",
+          "Completata"
+        ]
+      ],
+      "form": [
+        "Codice richiesta",
+        "Quartiere",
+        "Area verde",
+        "Intervento richiesto",
+        "Priorità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "interventi-programmati",
+      "title": "Interventi programmati",
+      "description": "Attività assegnate alle squadre, con date previste e avanzamento operativo.",
+      "metrics": [
+        {
+          "label": "Interventi in programma",
+          "value": "8"
+        },
+        {
+          "label": "Priorità alta o urgente",
+          "value": "3"
+        },
+        {
+          "label": "Squadre coinvolte",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Codice intervento",
+        "Quartiere",
+        "Area verde",
+        "Attività",
+        "Squadra",
+        "Data prevista",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "IV-1201",
+          "Lumo Alto",
+          "Giardino delle Nubi",
+          "Potatura alberi",
+          "Squadra Fronda",
+          "18/06/2025",
+          "In programma"
+        ],
+        [
+          "IV-1202",
+          "Vela Nord",
+          "Parco delle Lanterne",
+          "Riparazione irrigazione",
+          "Squadra Rugiada",
+          "18/06/2025",
+          "In corso"
+        ],
+        [
+          "IV-1203",
+          "Nubi Centro",
+          "Viale dei Salici",
+          "Rimozione ramo caduto",
+          "Squadra Chioma",
+          "19/06/2025",
+          "In corso"
+        ],
+        [
+          "IV-1204",
+          "Lumo Est",
+          "Boschetto delle Vele",
+          "Sfalcio e pulizia",
+          "Squadra Prato",
+          "19/06/2025",
+          "In programma"
+        ],
+        [
+          "IV-1205",
+          "Vela Sud",
+          "Piazza delle Foglie",
+          "Ripristino aiuola",
+          "Squadra Fronda",
+          "20/06/2025",
+          "In programma"
+        ],
+        [
+          "IV-1206",
+          "Nubi Centro",
+          "Parco delle Lanterne",
+          "Controllo giochi e siepi",
+          "Squadra Rugiada",
+          "20/06/2025",
+          "Completato"
+        ],
+        [
+          "IV-1207",
+          "Lumo Alto",
+          "Viale dei Salici",
+          "Potatura siepi",
+          "Squadra Chioma",
+          "21/06/2025",
+          "In programma"
+        ],
+        [
+          "IV-1208",
+          "Vela Nord",
+          "Giardino delle Nubi",
+          "Sostituzione panchina",
+          "Squadra Prato",
+          "21/06/2025",
+          "Completato"
+        ]
+      ],
+      "form": [
+        "Codice intervento",
+        "Quartiere",
+        "Area verde",
+        "Attività",
+        "Squadra",
+        "Data prevista",
+        "Stato"
+      ]
+    },
+    {
+      "id": "aree-verdi",
+      "title": "Aree verdi interessate",
+      "description": "Elenco delle aree coinvolte nelle richieste, utile per riconoscere ricorrenze e pianificare sopralluoghi.",
+      "metrics": [
+        {
+          "label": "Aree coinvolte",
+          "value": "8"
+        },
+        {
+          "label": "Quartieri interessati",
+          "value": "5"
+        },
+        {
+          "label": "Aree con più richieste",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Area verde",
+        "Quartiere",
+        "Tipologia",
+        "Richieste aperte",
+        "Ultimo controllo"
+      ],
+      "rows": [
+        [
+          "Giardino delle Nubi",
+          "Lumo Alto",
+          "Giardino pubblico",
+          "2",
+          "12/06/2025"
+        ],
+        [
+          "Parco delle Lanterne",
+          "Vela Nord",
+          "Parco urbano",
+          "2",
+          "13/06/2025"
+        ],
+        [
+          "Viale dei Salici",
+          "Nubi Centro",
+          "Viale alberato",
+          "2",
+          "13/06/2025"
+        ],
+        [
+          "Piazza delle Foglie",
+          "Lumo Alto",
+          "Aiuole e alberature",
+          "0",
+          "10/06/2025"
+        ],
+        [
+          "Boschetto delle Vele",
+          "Lumo Est",
+          "Bosco urbano",
+          "1",
+          "11/06/2025"
+        ],
+        [
+          "Prato dei Riflessi",
+          "Vela Sud",
+          "Prato pubblico",
+          "0",
+          "09/06/2025"
+        ],
+        [
+          "Orto delle Brume",
+          "Nubi Ovest",
+          "Giardino condiviso",
+          "0",
+          "12/06/2025"
+        ],
+        [
+          "Belvedere dei Rami",
+          "Lumo Est",
+          "Area panoramica",
+          "1",
+          "14/06/2025"
+        ]
+      ],
+      "form": [
+        "Area verde",
+        "Quartiere",
+        "Tipologia",
+        "Richieste aperte",
+        "Ultimo controllo"
+      ]
+    }
+  ],
+  "layout": "bacheca"
+}
